@@ -22,7 +22,7 @@ In the constructor you pass in your display type, the two arrays, amount of digi
 // display type: true=common anode; false=common cathode; segment pins; digit pins; 4 digits; 2ms refresh time
 SegmentController disp = SegmentController(true, segments, digits, 4, 2);
 ```
-To display something on the display you firstly have to call a display-function. More information can be found further dowm.
+To display something on the display you firstly have to call a display-function.
 Finally, you have to call the `disp.refresh();` method in your loop.
 Your sketch should look something like this:
 ```cpp
