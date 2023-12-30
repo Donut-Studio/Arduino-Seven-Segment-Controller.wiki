@@ -115,5 +115,36 @@ _Returns_ the corresponding byte of a number.
 
 ## `byte getCharacter(char character)`
 _Returns_ the corresponding byte of a character.
-- `char character` -> a character (0-9,a-z, `, ! ? = > < ( ) / \ * " ^`)
-- `` -> 
+- `char character` -> a character (0-9, a-z, `, ! ? = > < ( ) / \ * " ^`)
+
+## `byte getMinus()`
+_Returns_ the minus (`0b01000000`, g segment).
+
+## `byte getDot()`
+_Returns_ the dot (`0b10000000`, decimal point).
+
+## `byte getSegment(byte segmentIndex)`
+_Returns_ one of the segments as a byte.
+- `byte segmentIndex` -> the index of the segment
+
+
+***
+
+# Bytes
+
+## `byte combineBytes(byte byte1, byte byte2)`
+_Returns_ the two bytes combined with the and operation.
+- `byte byte1` -> the first byte
+- `byte byte2` -> the second byte
+
+## `byte subtractBytes(byte byte1, byte subtraction)`
+_Returns_ a new byte where the enabled segments from `subtraction` are disabled on `byte1`.
+- `byte byte1` -> the byte to subtract from
+- `byte subtraction` -> the segments to disable in the first byte
+
+## `byte setSegment(byte byte1, byte segmentIndex, bool value)`
+_Returns_ a new byte where a specific segment is enabled/disabled.
+- `byte byte1` -> the byte to enable/disable the segment
+- `byte segmentIndex` -> the index of the segment
+- `bool value` -> the value of the segment (false=off, true=on)
+
