@@ -110,5 +110,10 @@ _Returns_ the update time of the scroller.
 # Get
 
 ## `byte getNumber(int number)`
-_Returns_ the corresponding byte to a number.
-- `int number` -> a number from 0 to 9 
+_Returns_ the corresponding byte of a number.
+- `int number` -> a number from 0 to 9
+
+## `byte getCharacter(char character)`
+_Returns_ the corresponding byte of a character.
+- `char character` -> a character (0-9,a-z, `, ! ? = > < ( ) / \ * " ^`)
+- `` -> 
