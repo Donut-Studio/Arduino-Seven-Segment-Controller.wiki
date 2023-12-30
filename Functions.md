@@ -25,3 +25,8 @@ sets the brightness (0=off; 255=max)
 
 ## `void getBrightness()`
 _returns_ the current brightness 
+
+
+***
+
+# Display
