@@ -194,18 +194,23 @@ _Returns_ the blink interval.
 ## `void resetEffects()`
 Resets all effects.
 
-## ``
-_Returns_
-- `` -> 
 
-## ``
-_Returns_
-- `` -> 
+***
 
-## ``
-_Returns_
-- `` -> 
+# Other
 
-## ``
-_Returns_
-- `` -> 
+## `bool isNumberInRange(int number)`
+_Returns_ true if the number can be shown on the display, false if not.
+- `int number` -> the number to verify
+
+## `bool isNumberInRange(float number)`
+_Returns_ true if the number can be shown on the display, false if not.
+- `float number` -> the number to verify
+
+## `bool isDigitInRange(byte digitIndex)`
+_Returns_ true if the index is in range, false if not.
+- `byte digitIndex` -> the index to verify
+
+## `bool isSegmentInRange(byte segmentIndex)`
+_Returns_ true if the index is in range, false if not.
+- `byte segmentIndex` -> the index to verify
