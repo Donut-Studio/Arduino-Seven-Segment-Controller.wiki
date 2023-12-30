@@ -148,3 +148,64 @@ _Returns_ a new byte where a specific segment is enabled/disabled.
 - `byte segmentIndex` -> the index of the segment
 - `bool value` -> the value of the segment (false=off, true=on)
 
+## `bool isSegmentActive(byte byte1, byte segmentIndex)`
+_Returns_ true if the specific segment of a byte is active.
+- `byte byte1` -> the byte to check
+- `byte segmentIndex` -> the index of the segment
+
+
+***
+
+# Effects
+
+## `void setDigitState(byte digitIndex, bool value)`
+Enable/disable a digit of the display.
+- `byte digitIndex` -> the index of the digit
+- `bool value` -> the value of the digit (true=enabled, false=disabled)
+
+## `void setDigitStateAll(bool value)`
+Enables/disables all digits of the display.
+- `bool value` -> the value of the digits (true=enabled, false=disabled)
+
+## `bool getDigitState(byte digitIndex)`
+_Returns_ true if a digit is enabled, false if not.
+- `byte digitIndex` -> the index of the digit
+
+## `void setBlinking(byte digitIndex, bool value)`
+Enable/disable blinking on a digit of the display.
+- `byte digitIndex` -> the index of the digit
+- `bool value` -> the value of the blink effect (true=enabled, false=disabled)
+
+## `void setBlinkingAll(bool value)`
+Enables/disables blinking on all digits of the display.
+- `bool value` -> the value of the blink effect (true=enabled, false=disabled)
+
+## `bool getBlinking(byte digitIndex)`
+_Returns_ true if a digit blinks, false if not.
+- `byte digitIndex` -> the index of the digit
+
+## `void setBlinkInterval(unsigned int blinkInterval)`
+Sets the interval of the blink effect. The blink interval defines how long the digit is enabled/disabled.
+- `unsigned int blinkInterval` -> the blink interval in milliseconds
+
+## `unsigned int getBlinkInterval()`
+_Returns_ the blink interval.
+
+## `void resetEffects()`
+Resets all effects.
+
+## ``
+_Returns_
+- `` -> 
+
+## ``
+_Returns_
+- `` -> 
+
+## ``
+_Returns_
+- `` -> 
+
+## ``
+_Returns_
+- `` -> 
